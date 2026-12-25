@@ -13,6 +13,8 @@ AltasAI is a full-stack, AI-powered personal operating system. It is **not a to-
 
 The internal intelligence layer runs fully offline with no external AI dependency. Google Gemini is used optionally, only for language polish on top of already-computed internal decisions.
 
+[See the AltasAI mobile workflow on ZAURA](https://zaura.world/work/engineering/altas), from planning a task to a focus session and a daily reflection.
+
 ---
 
 ## 📑 Table of Contents
